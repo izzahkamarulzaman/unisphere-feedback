@@ -1,0 +1,552 @@
+
+/* =====================================
+   1. CUSTOM SPOOKYY FONT
+===================================== */
+
+@font-face {
+    font-family: 'Spookyy';
+    src: url('./Spookyy.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* =====================================
+   2. GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #F7F5F2;
+    --white: #FFFFFF;
+
+    --brown: #995333;
+    --cream: #FAF5E6;
+
+    --purple: #7765B5;
+    --purple-dark: #62519D;
+    --purple-light: #F0ECFA;
+
+    --heading: #211D3A;
+    --text: #88819A;
+
+    --border: #E2DEEA;
+    --gold: #E7A947;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--heading);
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   3. MAIN CONTAINER
+===================================== */
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 28px 15px;
+}
+
+
+/* =====================================
+   4. FORM CARD
+===================================== */
+
+.form-card {
+    width: 100%;
+    max-width: 600px;
+
+    padding: 35px;
+
+    background: var(--white);
+    border-radius: 24px;
+
+    box-shadow: 0 15px 45px
+        rgba(40, 30, 60, 0.07);
+
+    overflow: hidden;
+}
+
+
+/* =====================================
+   5. HALLOWEEN HEADER
+===================================== */
+
+.header-image {
+    position: relative;
+
+    width: 100%;
+    height: 190px;
+
+    margin-bottom: 25px;
+
+    border-radius: 15px;
+    overflow: hidden;
+
+    background: var(--brown);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* HEADER BACKGROUND IMAGE */
+
+.banner-img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+}
+
+
+/* =====================================
+   6. HEADER CONTENT
+===================================== */
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    width: 100%;
+    padding: 10px;
+
+    gap: 12px;
+}
+
+
+/* =====================================
+   7. WELCOME TEXT
+===================================== */
+
+.banner-title {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+
+    font-family: 'Spookyy', cursive;
+
+    color: var(--cream);
+
+    font-size: 40px;
+    font-weight: normal;
+
+    letter-spacing: 2px;
+    line-height: 1.1;
+
+    text-align: center;
+
+    background: transparent;
+    border: none;
+
+    text-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.4),
+        1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.banner-title span {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+
+/* =====================================
+   8. GROUP BADGE INSIDE HEADER
+===================================== */
+
+.header-tag {
+    display: inline-block;
+
+    padding: 7px 16px;
+
+    background: rgba(250, 245, 230, 0.95);
+
+    color: #7765B5;
+
+    border-radius: 30px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+    text-align: center;
+}
+
+
+/* =====================================
+   9. VIDEO SECTION
+===================================== */
+
+.video-section {
+    width: 90%;
+
+    margin: 0 auto 28px;
+
+    padding: 0;
+
+    background: transparent;
+    border: none;
+}
+
+
+/* VIDEO WRAPPER */
+
+.video-wrapper {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 1280 / 510;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #FFFFFF;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* VIDEO PLAYER */
+
+.feedback-video {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+
+    background: #FFFFFF;
+}
+
+
+/* =====================================
+   10. FORM INTRODUCTION
+===================================== */
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 29px;
+    font-weight: 700;
+
+    color: var(--heading);
+
+    margin-bottom: 12px;
+
+    line-height: 1.3;
+}
+
+.header p {
+    font-size: 14px;
+
+    color: var(--text);
+
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   11. FORM FIELDS
+===================================== */
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 11px;
+
+    color: var(--heading);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    display: block;
+
+    width: 100%;
+    padding: 16px;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    background: #FFFFFF;
+    color: var(--heading);
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.25s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--purple);
+
+    box-shadow: 0 0 0 3px
+        rgba(119, 101, 181, 0.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #A39BAD;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   12. STAR RATING
+===================================== */
+
+.rating {
+    display: flex;
+    gap: 7px;
+
+    margin: 8px 0 12px;
+}
+
+.star {
+    background: none;
+    border: none;
+
+    color: #DDD9E5;
+
+    font-size: 35px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.star:hover {
+    transform: scale(1.15);
+}
+
+.star.active {
+    color: var(--gold);
+}
+
+.star:focus-visible {
+    outline: 2px solid var(--purple);
+    border-radius: 5px;
+}
+
+#ratingText {
+    color: var(--text);
+    font-size: 12px;
+}
+
+
+/* =====================================
+   13. SUBMIT BUTTON
+===================================== */
+
+#submitBtn {
+    width: 100%;
+
+    padding: 17px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: var(--purple);
+    color: #FFFFFF;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+#submitBtn:hover {
+    background: var(--purple-dark);
+    transform: translateY(-2px);
+}
+
+#submitBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =====================================
+   14. STATUS MESSAGE
+===================================== */
+
+#statusMessage {
+    margin-top: 17px;
+
+    text-align: center;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.success {
+    color: #218653;
+}
+
+.error {
+    color: #D14343;
+}
+
+
+/* =====================================
+   15. FOOTER
+===================================== */
+
+.footer {
+    margin-top: 30px;
+
+    text-align: center;
+
+    color: #A09AAA;
+
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.footer-brand {
+    margin-top: 8px;
+
+    color: var(--purple);
+    font-weight: 600;
+}
+
+
+/* =====================================
+   16. MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 15px 10px;
+    }
+
+    .form-card {
+        padding: 22px 18px;
+        border-radius: 20px;
+    }
+
+    .header-image {
+        height: 180px;
+    }
+
+    .banner-title {
+        font-size: 29px;
+        letter-spacing: 1.5px;
+        line-height: 1.15;
+    }
+
+    .header-tag {
+        font-size: 9px;
+        padding: 6px 13px;
+    }
+
+    .banner-content {
+        gap: 10px;
+    }
+
+    .video-section {
+        width: 90%;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .star {
+        font-size: 31px;
+    }
+
+}
+
+
+/* =====================================
+   17. SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 350px) {
+
+    .header-image {
+        height: 160px;
+    }
+
+    .banner-title {
+        font-size: 23px;
+        letter-spacing: 1px;
+        line-height: 1.2;
+    }
+
+    .header-tag {
+        font-size: 8px;
+        padding: 6px 11px;
+    }
+
+    .video-section {
+        width: 90%;
+    }
+
+}
