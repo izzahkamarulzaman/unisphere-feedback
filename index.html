@@ -1,12 +1,11 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>UniSphere | Feedback Collection</title>
+    <title>UniSphere | Feedback Form</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -23,7 +22,7 @@
 
                 <img
                     src="./feedback-header.png"
-                    alt="Vintage Halloween illustration"
+                    alt="Halloween banner"
                     class="banner-img"
                 >
 
@@ -102,14 +101,13 @@
                         id="name"
                         name="name"
                         placeholder="Enter your full name"
-                        maxlength="100"
                         required
                     >
 
                 </div>
 
 
-                <!-- EMAIL ADDRESS -->
+                <!-- EMAIL -->
 
                 <div class="form-group">
 
@@ -120,7 +118,6 @@
                         id="email"
                         name="email"
                         placeholder="example@email.com"
-                        maxlength="254"
                         required
                     >
 
@@ -138,7 +135,6 @@
                         id="studentId"
                         name="studentId"
                         placeholder="Enter your student ID"
-                        maxlength="30"
                         required
                     >
 
@@ -149,36 +145,49 @@
 
                 <div class="form-group">
 
-                    <label>
-                        How would you rate your experience?
-                    </label>
+                    <label>How would you rate your experience?</label>
 
-                    <div class="rating" id="rating">
+                    <div class="rating">
 
-                        <button type="button" class="star"
+                        <button
+                            type="button"
+                            class="star"
                             data-value="1"
                             aria-label="1 star"
-                            aria-pressed="false">★</button>
+                            aria-pressed="false"
+                        >★</button>
 
-                        <button type="button" class="star"
+                        <button
+                            type="button"
+                            class="star"
                             data-value="2"
                             aria-label="2 stars"
-                            aria-pressed="false">★</button>
+                            aria-pressed="false"
+                        >★</button>
 
-                        <button type="button" class="star"
+                        <button
+                            type="button"
+                            class="star"
                             data-value="3"
                             aria-label="3 stars"
-                            aria-pressed="false">★</button>
+                            aria-pressed="false"
+                        >★</button>
 
-                        <button type="button" class="star"
+                        <button
+                            type="button"
+                            class="star"
                             data-value="4"
                             aria-label="4 stars"
-                            aria-pressed="false">★</button>
+                            aria-pressed="false"
+                        >★</button>
 
-                        <button type="button" class="star"
+                        <button
+                            type="button"
+                            class="star"
                             data-value="5"
                             aria-label="5 stars"
-                            aria-pressed="false">★</button>
+                            aria-pressed="false"
+                        >★</button>
 
                     </div>
 
@@ -188,14 +197,12 @@
                         name="rating"
                     >
 
-                    <small id="ratingText">
-                        Select your rating
-                    </small>
+                    <p id="ratingText">Select your rating</p>
 
                 </div>
 
 
-                <!-- FEEDBACK -->
+                <!-- YOUR FEEDBACK -->
 
                 <div class="form-group">
 
@@ -205,9 +212,29 @@
                         id="feedback"
                         name="feedback"
                         placeholder="Tell us about your experience..."
-                        maxlength="2000"
                         required
                     ></textarea>
+
+                </div>
+
+
+                <!-- IMPROVEMENT SUGGESTIONS -->
+
+                <div class="form-group">
+
+                    <label for="suggestion">
+                        Improvement Suggestions
+                    </label>
+
+                    <textarea
+                        id="suggestion"
+                        name="suggestion"
+                        placeholder="What would you like us to improve or add to UniSphere?"
+                    ></textarea>
+
+                    <p class="field-hint">
+                        Have an idea? Let us know how we can make UniSphere better.
+                    </p>
 
                 </div>
 
@@ -218,14 +245,7 @@
                     Submit Feedback
                 </button>
 
-
-                <!-- STATUS MESSAGE -->
-
-                <p
-                    id="statusMessage"
-                    role="status"
-                    aria-live="polite"
-                ></p>
+                <p id="statusMessage" aria-live="polite"></p>
 
             </form>
 
@@ -235,8 +255,7 @@
             <footer class="footer">
 
                 <p>
-                    Thank you for taking the time
-                    to share your thoughts.
+                    Thank you for taking the time to share your thoughts.
                 </p>
 
                 <p class="footer-brand">

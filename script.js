@@ -1,16 +1,14 @@
 
 /* ==========================================
-   GOOGLE APPS SCRIPT URL
+   1. GOOGLE APPS SCRIPT URL
 ========================================== */
-
-// Replace with your actual deployed Google Apps Script URL.
 
 const SCRIPT_URL =
     "https://script.google.com/macros/s/AKfycby1d0n9YFLROFcwvTUeLk9LAqOaJM0lk3HW7vD5fJwm9QivvJ_1TlKoqHruyuVgpyHX/exec";
 
 
 /* ==========================================
-   VIDEO AUTOPLAY AND LOOP
+   2. VIDEO AUTOPLAY AND LOOP
 ========================================== */
 
 const video = document.getElementById("unisphereVideo");
@@ -22,16 +20,14 @@ if (video) {
     video.playsInline = true;
 
     video.play().catch(error => {
-
         console.log("Video autoplay issue:", error);
-
     });
 
 }
 
 
 /* ==========================================
-   STAR RATING
+   3. STAR RATING
 ========================================== */
 
 const stars = document.querySelectorAll(".star");
@@ -42,6 +38,14 @@ const ratingText = document.getElementById("ratingText");
 
 let selectedRating = 0;
 
+const descriptions = [
+    "",
+    "Poor",
+    "Fair",
+    "Good",
+    "Very Good",
+    "Excellent"
+];
 
 stars.forEach((star) => {
 
@@ -67,16 +71,6 @@ stars.forEach((star) => {
 
         });
 
-
-        const descriptions = [
-            "",
-            "Poor",
-            "Fair",
-            "Good",
-            "Very Good",
-            "Excellent"
-        ];
-
         ratingText.textContent =
             selectedRating + " / 5 - " +
             descriptions[selectedRating];
@@ -87,14 +81,17 @@ stars.forEach((star) => {
 
 
 /* ==========================================
-   FEEDBACK FORM SUBMISSION
+   4. FEEDBACK FORM SUBMISSION
 ========================================== */
 
-const feedbackForm = document.getElementById("feedbackForm");
+const feedbackForm =
+    document.getElementById("feedbackForm");
 
-const submitBtn = document.getElementById("submitBtn");
+const submitBtn =
+    document.getElementById("submitBtn");
 
-const statusMessage = document.getElementById("statusMessage");
+const statusMessage =
+    document.getElementById("statusMessage");
 
 
 feedbackForm.addEventListener("submit", async (event) => {
@@ -133,7 +130,7 @@ feedbackForm.addEventListener("submit", async (event) => {
     }
 
 
-    // DISABLE BUTTON
+    // DISABLE SUBMIT BUTTON
 
     submitBtn.disabled = true;
 
@@ -155,6 +152,7 @@ feedbackForm.addEventListener("submit", async (event) => {
     data.append("studentId", formData.get("studentId"));
     data.append("rating", selectedRating);
     data.append("feedback", formData.get("feedback"));
+    data.append("suggestion", formData.get("suggestion") || "");
 
 
     try {
@@ -168,11 +166,14 @@ feedbackForm.addEventListener("submit", async (event) => {
         });
 
 
-        // no-cors cannot confirm the actual
-        // Google Sheets server response.
+        /*
+         * no-cors does not allow JavaScript
+         * to read the actual server response.
+         * Verify the saved row in Google Sheets.
+         */
 
         statusMessage.textContent =
-            "Your submission was sent. Please check the spreadsheet.";
+            "Your submission was sent. Thank you for your feedback!";
 
         statusMessage.className = "success";
 
@@ -185,7 +186,6 @@ feedbackForm.addEventListener("submit", async (event) => {
 
         ratingValue.value = "";
 
-
         stars.forEach((star) => {
 
             star.classList.remove("active");
@@ -193,7 +193,6 @@ feedbackForm.addEventListener("submit", async (event) => {
             star.setAttribute("aria-pressed", "false");
 
         });
-
 
         ratingText.textContent = "Select your rating";
 

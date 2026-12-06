@@ -47,6 +47,11 @@
     --gold: #E7A947;
 }
 
+
+/* =====================================
+   3. BODY
+===================================== */
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     background: var(--background);
@@ -56,7 +61,7 @@ body {
 
 
 /* =====================================
-   3. MAIN CONTAINER
+   4. MAIN CONTAINER
 ===================================== */
 
 .container {
@@ -72,17 +77,30 @@ body {
 
 
 /* =====================================
-   4. FORM CARD
+   5. FORM CARD
+   HALLOWEEN BACKGROUND WITH OVERLAY
 ===================================== */
 
 .form-card {
+    position: relative;
+
     width: 100%;
     max-width: 600px;
 
     padding: 35px;
 
-    background: var(--form-background);
     border-radius: 24px;
+
+    background:
+        linear-gradient(
+            rgba(250, 247, 242, 0.82),
+            rgba(250, 247, 242, 0.82)
+        ),
+        url('./feedback-header.png');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
     box-shadow: 0 15px 45px
         rgba(40, 30, 60, 0.07);
@@ -92,7 +110,7 @@ body {
 
 
 /* =====================================
-   5. HALLOWEEN HEADER
+   6. HALLOWEEN HEADER
 ===================================== */
 
 .header-image {
@@ -131,7 +149,7 @@ body {
 
 
 /* =====================================
-   6. HEADER CONTENT
+   7. HEADER CONTENT
 ===================================== */
 
 .banner-content {
@@ -154,7 +172,7 @@ body {
 
 
 /* =====================================
-   7. WELCOME TEXT
+   8. WELCOME TEXT
 ===================================== */
 
 .banner-title {
@@ -193,7 +211,7 @@ body {
 
 
 /* =====================================
-   8. GROUP BADGE
+   9. GROUP BADGE
 ===================================== */
 
 .header-tag {
@@ -218,7 +236,7 @@ body {
 
 
 /* =====================================
-   9. VIDEO SECTION
+   10. VIDEO SECTION
 ===================================== */
 
 .video-section {
@@ -271,7 +289,7 @@ body {
 
 
 /* =====================================
-   10. FORM INTRODUCTION
+   11. FORM INTRODUCTION
 ===================================== */
 
 .header {
@@ -299,7 +317,7 @@ body {
 
 
 /* =====================================
-   11. FORM FIELDS
+   12. FORM FIELDS
 ===================================== */
 
 .form-group {
@@ -360,7 +378,58 @@ textarea {
 
 
 /* =====================================
-   12. STAR RATING
+   13. IMPROVEMENT SUGGESTIONS
+===================================== */
+
+#suggestion {
+    display: block;
+
+    width: 100%;
+    min-height: 120px;
+
+    padding: 16px;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    background: #FFFFFF;
+    color: var(--heading);
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+
+    resize: vertical;
+
+    line-height: 1.6;
+
+    transition: 0.25s ease;
+}
+
+#suggestion:focus {
+    border-color: var(--purple);
+
+    box-shadow: 0 0 0 3px
+        rgba(119, 101, 181, 0.12);
+}
+
+#suggestion::placeholder {
+    color: #A39BAD;
+}
+
+.field-hint {
+    margin-top: 8px;
+
+    color: var(--text);
+
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   14. STAR RATING
 ===================================== */
 
 .rating {
@@ -403,7 +472,7 @@ textarea {
 
 
 /* =====================================
-   13. SUBMIT BUTTON
+   15. SUBMIT BUTTON
 ===================================== */
 
 #submitBtn {
@@ -438,7 +507,7 @@ textarea {
 
 
 /* =====================================
-   14. STATUS MESSAGE
+   16. STATUS MESSAGE
 ===================================== */
 
 #statusMessage {
@@ -460,7 +529,7 @@ textarea {
 
 
 /* =====================================
-   15. FOOTER
+   17. FOOTER
 ===================================== */
 
 .footer {
@@ -483,7 +552,7 @@ textarea {
 
 
 /* =====================================
-   16. MOBILE RESPONSIVE
+   18. MOBILE RESPONSIVE
 ===================================== */
 
 @media (max-width: 480px) {
@@ -495,6 +564,8 @@ textarea {
     .form-card {
         padding: 22px 18px;
         border-radius: 20px;
+
+        background-position: center;
     }
 
     .header-image {
@@ -543,7 +614,7 @@ textarea {
 
 
 /* =====================================
-   17. SMALL MOBILE SCREENS
+   19. SMALL MOBILE SCREENS
 ===================================== */
 
 @media (max-width: 350px) {
