@@ -163,7 +163,7 @@ body {
 
     color: var(--cream);
 
-    font-size: 40px;
+    font-size: 50px;
     font-weight: normal;
 
     letter-spacing: 2px;
@@ -197,13 +197,13 @@ body {
 
     background: rgba(250, 245, 230, 0.95);
 
-    color: #7765B5;
+    color: #392616;
 
     border-radius: 30px;
 
     font-family: Arial, Helvetica, sans-serif;
 
-    font-size: 10px;
+    font-size: 15px;
     font-weight: 700;
 
     letter-spacing: 1.2px;
