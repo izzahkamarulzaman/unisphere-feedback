@@ -6,7 +6,7 @@
 // Replace with your actual deployed Google Apps Script URL.
 
 const SCRIPT_URL =
-    "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
+    "https://script.google.com/macros/s/AKfycby1d0n9YFLROFcwvTUeLk9LAqOaJM0lk3HW7vD5fJwm9QivvJ_1TlKoqHruyuVgpyHX/exec";
 
 
 /* ==========================================
