@@ -23,19 +23,26 @@
 }
 
 :root {
-    --background: #F7F5F2;
+    /* BACKGROUND COLOURS */
+    --background: #F8EBDD;
+    --form-background: #FAF7F2;
+    --video-background: #FAF7F2;
     --white: #FFFFFF;
 
+    /* HALLOWEEN COLOURS */
     --brown: #995333;
     --cream: #FAF5E6;
 
+    /* PURPLE THEME */
     --purple: #7765B5;
     --purple-dark: #62519D;
     --purple-light: #F0ECFA;
 
+    /* TEXT COLOURS */
     --heading: #211D3A;
     --text: #88819A;
 
+    /* OTHER COLOURS */
     --border: #E2DEEA;
     --gold: #E7A947;
 }
@@ -74,7 +81,7 @@ body {
 
     padding: 35px;
 
-    background: var(--white);
+    background: var(--form-background);
     border-radius: 24px;
 
     box-shadow: 0 15px 45px
@@ -160,8 +167,7 @@ body {
     width: 100%;
 
     font-family: 'Spookyy', cursive;
-
-    color: var(--cream);
+    color: #FFF4E3;
 
     font-size: 50px;
     font-weight: normal;
@@ -175,8 +181,8 @@ body {
     border: none;
 
     text-shadow:
-        0 2px 5px rgba(0, 0, 0, 0.4),
-        1px 1px 2px rgba(0, 0, 0, 0.3);
+        0 3px 6px rgba(57, 38, 22, 0.65),
+        2px 2px 3px rgba(0, 0, 0, 0.35);
 }
 
 .banner-title span {
@@ -187,7 +193,7 @@ body {
 
 
 /* =====================================
-   8. GROUP BADGE INSIDE HEADER
+   8. GROUP BADGE
 ===================================== */
 
 .header-tag {
@@ -217,6 +223,7 @@ body {
 
 .video-section {
     width: 90%;
+    max-width: 100%;
 
     margin: 0 auto 28px;
 
@@ -234,13 +241,13 @@ body {
 
     width: 100%;
 
-    aspect-ratio: 1280 / 510;
+    aspect-ratio: 16 / 9;
 
     overflow: hidden;
 
     border-radius: 10px;
 
-    background: #FFFFFF;
+    background: var(--video-background);
 
     display: flex;
     justify-content: center;
@@ -259,7 +266,7 @@ body {
     object-fit: contain;
     object-position: center;
 
-    background: #FFFFFF;
+    background: var(--video-background);
 }
 
 
@@ -511,6 +518,18 @@ textarea {
 
     .video-section {
         width: 90%;
+        margin: 0 auto 24px;
+    }
+
+    .video-wrapper {
+        aspect-ratio: 16 / 9;
+        border-radius: 8px;
+    }
+
+    .feedback-video {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
     }
 
     .header h1 {
@@ -520,7 +539,6 @@ textarea {
     .star {
         font-size: 31px;
     }
-
 }
 
 
@@ -549,4 +567,7 @@ textarea {
         width: 90%;
     }
 
+    .video-wrapper {
+        aspect-ratio: 16 / 9;
+    }
 }
