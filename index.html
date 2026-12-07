@@ -4,50 +4,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>UniSphere | Feedback Form</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <main class="container">
-
         <div class="form-card">
 
-            <!-- HALLOWEEN HEADER -->
-
-            <header class="header-image">
-
-                <img
-                    src="./feedback-header.png"
-                    alt="Halloween banner"
-                    class="banner-img"
-                >
+            <!-- Halloween Header -->
+            <div class="header-image">
+                <img src="./feedback-header.png"
+                     alt="Welcome to UniSphere"
+                     class="banner-img">
 
                 <div class="banner-content">
-
                     <div class="banner-title">
                         <span>WELCOME TO</span>
                         <span>UNISPHERE</span>
                     </div>
 
-                    <span class="header-tag">
+                    <div class="header-tag">
                         L01-T01 | GROUP 15
-                    </span>
-
+                    </div>
                 </div>
+            </div>
 
-            </header>
-
-
-            <!-- UNISPHERE VIDEO -->
-
+            <!-- UniSphere Logo Video -->
             <section class="video-section">
-
                 <div class="video-wrapper">
-
                     <video
                         id="unisphereVideo"
                         class="feedback-video"
@@ -55,220 +41,118 @@
                         muted
                         loop
                         playsinline
-                        preload="auto"
-                    >
+                        preload="auto">
 
                         <source
                             src="./unisphere-video-white-bg.mp4"
-                            type="video/mp4"
-                        >
+                            type="video/mp4">
 
-                        Your browser does not support HTML video.
-
+                        Your browser does not support the video tag.
                     </video>
-
                 </div>
-
             </section>
 
-
-            <!-- FORM INTRODUCTION -->
-
+            <!-- Form Introduction -->
             <div class="header">
-
                 <h1>We value your feedback.</h1>
-
                 <p>
-                    Your opinion helps us improve.
-                    Share your thoughts with us!
+                    Your opinion helps us improve. Share your thoughts with us!
                 </p>
-
             </div>
 
-
-            <!-- FEEDBACK FORM -->
-
+            <!-- Feedback Form -->
             <form id="feedbackForm">
 
-                <!-- FULL NAME -->
-
+                <!-- Full Name -->
                 <div class="form-group">
-
                     <label for="name">Full Name</label>
-
                     <input
                         type="text"
                         id="name"
                         name="name"
                         placeholder="Enter your full name"
-                        required
-                    >
-
+                        required>
                 </div>
 
-
-                <!-- EMAIL -->
-
+                <!-- Email -->
                 <div class="form-group">
-
                     <label for="email">Email Address</label>
-
                     <input
                         type="email"
                         id="email"
                         name="email"
                         placeholder="example@email.com"
-                        required
-                    >
-
+                        required>
                 </div>
 
-
-                <!-- STUDENT ID -->
-
+                <!-- Student ID -->
                 <div class="form-group">
-
                     <label for="studentId">Student ID</label>
-
                     <input
                         type="text"
                         id="studentId"
                         name="studentId"
                         placeholder="Enter your student ID"
-                        required
-                    >
-
+                        required>
                 </div>
 
-
-                <!-- STAR RATING -->
-
+                <!-- Star Rating -->
                 <div class="form-group">
-
                     <label>How would you rate your experience?</label>
 
-                    <div class="rating">
+                    <div class="rating-container">
+                        <div class="stars" id="stars">
+                            <button type="button" class="star" data-value="1"
+                                aria-label="1 star" aria-pressed="false">★</button>
+                            <button type="button" class="star" data-value="2"
+                                aria-label="2 stars" aria-pressed="false">★</button>
+                            <button type="button" class="star" data-value="3"
+                                aria-label="3 stars" aria-pressed="false">★</button>
+                            <button type="button" class="star" data-value="4"
+                                aria-label="4 stars" aria-pressed="false">★</button>
+                            <button type="button" class="star" data-value="5"
+                                aria-label="5 stars" aria-pressed="false">★</button>
+                        </div>
 
-                        <button
-                            type="button"
-                            class="star"
-                            data-value="1"
-                            aria-label="1 star"
-                            aria-pressed="false"
-                        >★</button>
+                        <input
+                            type="hidden"
+                            id="ratingValue"
+                            name="rating"
+                            required>
 
-                        <button
-                            type="button"
-                            class="star"
-                            data-value="2"
-                            aria-label="2 stars"
-                            aria-pressed="false"
-                        >★</button>
-
-                        <button
-                            type="button"
-                            class="star"
-                            data-value="3"
-                            aria-label="3 stars"
-                            aria-pressed="false"
-                        >★</button>
-
-                        <button
-                            type="button"
-                            class="star"
-                            data-value="4"
-                            aria-label="4 stars"
-                            aria-pressed="false"
-                        >★</button>
-
-                        <button
-                            type="button"
-                            class="star"
-                            data-value="5"
-                            aria-label="5 stars"
-                            aria-pressed="false"
-                        >★</button>
-
+                        <p id="ratingText">Select your rating</p>
                     </div>
-
-                    <input
-                        type="hidden"
-                        id="ratingValue"
-                        name="rating"
-                    >
-
-                    <p id="ratingText">Select your rating</p>
-
                 </div>
 
-
-                <!-- YOUR FEEDBACK -->
-
+                <!-- Feedback -->
                 <div class="form-group">
-
                     <label for="feedback">Your Feedback</label>
-
                     <textarea
                         id="feedback"
                         name="feedback"
-                        placeholder="Tell us about your experience..."
-                        required
-                    ></textarea>
-
+                        rows="5"
+                        placeholder="Share your thoughts with us..."
+                        required></textarea>
                 </div>
 
-
-                <!-- IMPROVEMENT SUGGESTIONS -->
-
-                <div class="form-group">
-
-                    <label for="suggestion">
-                        Improvement Suggestions
-                    </label>
-
-                    <textarea
-                        id="suggestion"
-                        name="suggestion"
-                        placeholder="What would you like us to improve or add to UniSphere?"
-                    ></textarea>
-
-                    <p class="field-hint">
-                        Have an idea? Let us know how we can make UniSphere better.
-                    </p>
-
-                </div>
-
-
-                <!-- SUBMIT BUTTON -->
-
+                <!-- Submit -->
                 <button type="submit" id="submitBtn">
                     Submit Feedback
                 </button>
 
-                <p id="statusMessage" aria-live="polite"></p>
+                <p id="statusMessage" class="status-message"></p>
 
             </form>
 
-
-            <!-- FOOTER -->
-
+            <!-- Footer -->
             <footer class="footer">
-
-                <p>
-                    Thank you for taking the time to share your thoughts.
-                </p>
-
-                <p class="footer-brand">
-                    UniSphere | Your Campus, One Connected Space.
-                </p>
-
+                <p>Thank you for taking the time to share your thoughts.</p>
+                <span>UniSphere | Your Campus, One Connected Space.</span>
             </footer>
 
         </div>
-
     </main>
 
     <script src="script.js"></script>
-
 </body>
 </html>
