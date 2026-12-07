@@ -6,7 +6,7 @@
 }
 
 :root {
-    --background: #F7F5F2;
+    --background: #3A2213;
     --white: #FFFFFF;
     --brown: #995333;
     --deep-brown: #3A2213;
@@ -49,11 +49,11 @@ body {
     padding: 35px;
     border-radius: 24px;
 
-    /* Deep Brown Halloween Background */
+    /* Original Faded Halloween Background */
     background:
         linear-gradient(
-            rgba(58, 34, 19, 0.88),
-            rgba(58, 34, 19, 0.88)
+            rgba(255, 248, 240, 0.80),
+            rgba(255, 248, 240, 0.80)
         ),
         url("./feedback-header.png");
 
@@ -153,13 +153,13 @@ body {
 }
 
 .header h1 {
-    color: var(--cream);
+    color: var(--heading);
     font-size: 29px;
     margin-bottom: 16px;
 }
 
 .header p {
-    color: #F0DCC8;
+    color: var(--text);
     font-size: 14px;
     line-height: 1.6;
 }
@@ -172,7 +172,7 @@ body {
 .form-group label {
     display: block;
     margin-bottom: 10px;
-    color: var(--cream);
+    color: var(--heading);
     font-size: 14px;
     font-weight: 600;
 }
@@ -240,7 +240,7 @@ body {
 
 #ratingText {
     margin-top: 8px;
-    color: #F0DCC8;
+    color: var(--text);
     font-size: 13px;
 }
 
@@ -278,29 +278,29 @@ body {
 }
 
 .status-message.success {
-    color: #A8E6B8;
+    color: #39845A;
 }
 
 .status-message.error {
-    color: #FFB4A8;
+    color: #C0392B;
 }
 
 /* Footer */
 .footer {
     margin-top: 35px;
     padding-top: 20px;
-    border-top: 1px solid rgba(250, 245, 230, 0.25);
+    border-top: 1px solid rgba(226, 222, 234, 0.8);
     text-align: center;
 }
 
 .footer p {
-    color: #F0DCC8;
+    color: var(--text);
     font-size: 13px;
     margin-bottom: 10px;
 }
 
 .footer span {
-    color: var(--gold);
+    color: var(--purple-dark);
     font-size: 11px;
     letter-spacing: 0.5px;
 }
