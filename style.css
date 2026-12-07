@@ -100,7 +100,11 @@ body {
     line-height: 1.1;
     letter-spacing: 2px;
     color: var(--cream);
-    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.35);
+
+    /* Text Shadow */
+    text-shadow:
+        2px 3px 3px rgba(0, 0, 0, 0.45),
+        0px 5px 8px rgba(0, 0, 0, 0.30);
 }
 
 /* Header Tag */
