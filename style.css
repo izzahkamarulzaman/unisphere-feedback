@@ -10,8 +10,8 @@
 }
 
 @font-face {
-    font-family: 'MonsterSpooky';
-    src: url('./MonsterSpooky-Regular.ttf') format('truetype');
+    font-family: 'SpookyScary';
+    src: url('./Spooky Scary Creepy.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -186,9 +186,9 @@ body {
     margin-bottom: 35px;
 }
 
-/* New MonsterSpooky Heading */
+/* Spooky Scary Creepy Heading */
 .header h1 {
-    font-family: 'MonsterSpooky', cursive;
+    font-family: 'SpookyScary', cursive;
     color: var(--heading);
     font-size: 32px;
     font-weight: normal;
