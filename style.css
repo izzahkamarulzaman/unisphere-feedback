@@ -9,6 +9,7 @@
     --background: #F7F5F2;
     --white: #FFFFFF;
     --brown: #995333;
+    --deep-brown: #3A2213;
     --cream: #FAF5E6;
     --purple: #7765B5;
     --purple-dark: #62519D;
@@ -48,11 +49,11 @@ body {
     padding: 35px;
     border-radius: 24px;
 
-    /* Halloween Background */
+    /* Deep Brown Halloween Background */
     background:
         linear-gradient(
-            rgba(255, 248, 240, 0.80),
-            rgba(255, 248, 240, 0.80)
+            rgba(58, 34, 19, 0.88),
+            rgba(58, 34, 19, 0.88)
         ),
         url("./feedback-header.png");
 
@@ -60,7 +61,7 @@ body {
     background-position: center;
     background-repeat: repeat;
 
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
 }
 
 /* Halloween Header */
@@ -113,7 +114,7 @@ body {
     padding: 6px 18px;
     border-radius: 30px;
     background: var(--cream);
-    color: #3A2213;
+    color: var(--deep-brown);
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -152,13 +153,13 @@ body {
 }
 
 .header h1 {
-    color: var(--heading);
+    color: var(--cream);
     font-size: 29px;
     margin-bottom: 16px;
 }
 
 .header p {
-    color: var(--text);
+    color: #F0DCC8;
     font-size: 14px;
     line-height: 1.6;
 }
@@ -171,7 +172,7 @@ body {
 .form-group label {
     display: block;
     margin-bottom: 10px;
-    color: var(--heading);
+    color: var(--cream);
     font-size: 14px;
     font-weight: 600;
 }
@@ -239,7 +240,7 @@ body {
 
 #ratingText {
     margin-top: 8px;
-    color: var(--text);
+    color: #F0DCC8;
     font-size: 13px;
 }
 
@@ -277,29 +278,29 @@ body {
 }
 
 .status-message.success {
-    color: #39845A;
+    color: #A8E6B8;
 }
 
 .status-message.error {
-    color: #C0392B;
+    color: #FFB4A8;
 }
 
 /* Footer */
 .footer {
     margin-top: 35px;
     padding-top: 20px;
-    border-top: 1px solid rgba(226, 222, 234, 0.8);
+    border-top: 1px solid rgba(250, 245, 230, 0.25);
     text-align: center;
 }
 
 .footer p {
-    color: var(--text);
+    color: #F0DCC8;
     font-size: 13px;
     margin-bottom: 10px;
 }
 
 .footer span {
-    color: var(--purple-dark);
+    color: var(--gold);
     font-size: 11px;
     letter-spacing: 0.5px;
 }
