@@ -85,8 +85,8 @@ body {
     /* Faded Halloween Background */
     background:
         linear-gradient(
-            rgba(255, 248, 240, 0.80),
-            rgba(255, 248, 240, 0.80)
+            rgba(255, 248, 240, 0.75),
+            rgba(255, 248, 240, 0.75)
         ),
         url("./feedback-header.png");
 
@@ -285,7 +285,7 @@ body {
 .star {
     border: none;
     background: transparent;
-    color: #D8D3E2;
+    color: #FAF5E6;
     font-size: 35px;
     cursor: pointer;
     transition: 0.2s ease;
